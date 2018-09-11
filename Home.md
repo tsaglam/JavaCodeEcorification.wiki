@@ -10,9 +10,10 @@ For the extraction of Ecore metamodels from Java code, an automated approach was
 ### Ecorification Process
 The Ecorification process currently consists out of the following steps:
 
-* Extracting an Ecore metamodel from the project (see [EcoreMetamodelExtraction](https://github.com/tsaglam/EcoreMetamodelExtraction)).
+* Extracting an Ecore metamodel from the project (see [EcoreMetamodelExtraction](https://github.com/tsaglam/EcoreMetamodelExtraction)) and retrieving the output project.
 * Generating a GenModel for the Ecore metamodel using it to generate the model code ([see 1.](https://github.com/tsaglam/JavaCodeEcorification/wiki/1.-Ecore-Model-CodeGen)).
 * Renaming the original Ecore factories and generating custom factories in their original place ([see 2.](https://github.com/tsaglam/JavaCodeEcorification/wiki/2.-Custom-Ecore-Factories)).
+* Creating default constructor stubs, exposing non-public classes (TODO).
 * Generating the wrapper classes and adding the necessary Xtend dependencies ([see 3.](https://github.com/tsaglam/JavaCodeEcorification/wiki/3.-Wrapper-Generation))
 * Adapting the Ecore code to use the original Java types instead of the Ecore types ([see 4.](https://github.com/tsaglam/JavaCodeEcorification/wiki/4.-Ecore-Code-Adaption)).
 * Editing the realization and specialization relations of the original classes ([see 5.](https://github.com/tsaglam/JavaCodeEcorification/wiki/5.--Super-Relation-Adaption)).
