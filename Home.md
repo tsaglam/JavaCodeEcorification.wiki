@@ -22,5 +22,5 @@ The Ecorification process currently consists out of the following steps:
 These steps are visualized in the following diagram:
 
 <p align="center"> 
-<img alt="Diagram of the Ecorification Workflow" src="https://www.lucidchart.com/publicSegments/view/e66e0a8e-8d9b-42a1-8475-6bb31f835c05/image.png" width="550">
+<img alt="Diagram of the Ecorification Workflow" src="https://www.lucidchart.com/publicSegments/view/9104c8e6-1b2e-41bd-99dc-ea1d6d75dcf7/image.png" width="550">
 </p>
