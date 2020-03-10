@@ -8,7 +8,7 @@ For the extraction of Ecore metamodels from Java code, an automated approach was
 **IMPORTANT: This first implementation is prototypical and is opposed to the Ecore metamodel extraction currently limited to the ecorification of few selected features.** 
 
 ### Ecorification Process
-The Ecorification process currently consists out of the following steps:
+The Ecorification process currently consists of the following steps:
 
 * Extracting an Ecore metamodel from the project (see [EcoreMetamodelExtraction](https://github.com/tsaglam/EcoreMetamodelExtraction)) and retrieving the output project.
 * Generating a GenModel for the Ecore metamodel using it to generate the model code ([see 1.](https://github.com/tsaglam/JavaCodeEcorification/wiki/1.-Ecore-Model-CodeGen)).
